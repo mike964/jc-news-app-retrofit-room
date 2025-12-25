@@ -1,6 +1,5 @@
 package com.loc.newsapp.presentation.onboarding
 
-
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.loc.newsapp.domain.usecases.app_entry.AppEntryUseCases
